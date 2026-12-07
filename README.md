@@ -39,11 +39,11 @@ The dashboard provides an interactive view of sales performance through KPI card
 
 ### Desktop Dashboard
 
-![Desktop Dashboard](Screenshots/Desktop-device-powerbi-screenshot.jpg)
+![Desktop Dashboard](Desktop-device-powerbi-screenshot.jpg)
 
 ### Mobile Dashboard
 
-![Mobile Dashboard](Screenshots/Mobile-Device-Powerbi-screenshot.jpg)
+![Mobile Dashboard](Mobile-Device-Powerbi-screenshot.jpg)
 
 ## Repository Structure
 │
